@@ -1,0 +1,97 @@
+<!DOCTYPE html><html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coget Couverture</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+        header {
+            background: #2c3e50;
+            color: white;
+            padding: 40px 20px;
+            text-align: center;
+        }
+        nav {
+            background: #34495e;
+            text-align: center;
+            padding: 10px;
+        }
+        nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        section {
+            padding: 40px 20px;
+        }
+        .services {
+            background: #ecf0f1;
+        }
+        .contact {
+            background: #f8f8f8;
+        }
+        footer {
+            background: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+        .contact-form input, .contact-form textarea {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 15px;
+            border: 1px solid #ccc;
+        }
+        .contact-form button {
+            background: #2c3e50;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            cursor: pointer;
+        }
+        .contact-info {
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body><header>
+    <h1>Coget Couverture</h1>
+    <p>Votre expert en travaux de couverture</p>
+</header><nav>
+    <a href="#apropos">À propos</a>
+    <a href="#services">Services</a>
+    <a href="#contact">Contact</a>
+</nav><section id="apropos">
+    <h2>À propos</h2>
+    <p>Coget Couverture est une entreprise spécialisée dans les travaux de couverture. Nous mettons notre savoir-faire et notre expérience au service de vos projets, qu'il s'agisse de rénovation, de réparation ou d'installation de toitures.</p>
+</section><section id="services" class="services">
+    <h2>Nos services</h2>
+    <ul>
+        <li>Pose et rénovation de toiture</li>
+        <li>Réparation de fuites et infiltrations</li>
+        <li>Nettoyage et démoussage de toiture</li>
+        <li>Isolation thermique par la toiture</li>
+        <li>Travaux de zinguerie</li>
+    </ul>
+</section><section id="contact" class="contact">
+    <h2>Contactez-nous</h2>
+    <form class="contact-form">
+        <input type="text" name="nom" placeholder="Votre nom" required>
+        <input type="email" name="email" placeholder="Votre e-mail" required>
+        <textarea name="message" placeholder="Votre message" rows="5" required></textarea>
+        <button type="submit">Envoyer</button>
+    </form>
+    <div class="contact-info">
+        <p><strong>Email :</strong> cogetcouverture@gmail.com</p>
+        <p><strong>Téléphone :</strong> 07 67 35 91 59</p>
+    </div>
+</section><footer>
+    <p>&copy; 2025 Coget Couverture. Tous droits réservés.</p>
+</footer></body>
+</html>
